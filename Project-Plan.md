@@ -4,11 +4,11 @@
 
 ## Workflow
 
-A) Subset of Data (DNA)                                    Subset of Data (RNA)
-B) Read Illumina Data (FASTQC) 
-C) Preprocessing (Trimmomatic)                                  
-D) DNA Assembly (Spades)                                 Assembly (Trinity) 
-E) Assembly Assesment (MUMerplot and BCFtools)                                   Alignment (BWA)
+A) Subset of Data (DNA and RNA)
+B) Read Illumina Data (FASTQC)
+C) Preprocessing (Trimmomatic)
+D) DNA Assembly (Spades)
+E) Assembly Assesment (MUMerplot and BCFtools)
 F) Annotation via Maker 2 
 G) Analysis of differential expression (Htseq) 
 H) Visualization using Artemis 
