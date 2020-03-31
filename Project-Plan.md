@@ -14,6 +14,8 @@ G) Analysis of differential expression (Htseq)
 H) Visualization using Artemis 
 
 
+***
+
 ### Basic Analysis 
 1) Collection of subset of data (DNA and RNA both)
 2) Reads quality control FASTQC (~3 min)
